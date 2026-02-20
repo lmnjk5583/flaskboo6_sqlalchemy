@@ -1,0 +1,5 @@
+/* HTML에 작성하신 CRUD 클래스 스타일 */
+.CRUD {
+    color: black !important; /* 글씨를 검은색으로 강제 변경 */
+    font-size: 50px;
+}
